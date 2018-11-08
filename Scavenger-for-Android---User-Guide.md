@@ -2,7 +2,7 @@
 
 ## Install Termux
 
-The first step needed for running the Scavenger Burst miner on an Android device is installing the Termux app. The Termux app can be installer from the Google Play Store.
+The first step needed for running the Scavenger Burst miner on an Android device is installing the Termux app. The Termux app can be installed from the Google Play Store.
 
 _Optional:_
 
